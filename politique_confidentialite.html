@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de confidentialité - GoalStep</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 18px;
+            line-height: 1.5;
+            color: #FFFFFF;
+            background: #0B1026;
+        }
+        h1, h2 {
+            color: #00E0FF;
+        }
+        h1 {
+            margin-bottom: 16px;
+        }
+        p {
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Politique de confidentialité</h1>
+
+<p><strong>Dernière mise à jour :</strong> 9 mars 2026</p>
+
+<h2>1. Introduction</h2>
+<p>GoalStep est une application visant à aider l'utilisateur à définir, planifier et atteindre ses objectifs de progression. Afin d'assurer une transparence maximale, la présente politique décrit la manière dont nous collectons, utilisons, stockons et protégeons les informations de l'utilisateur.</p>
+
+<h2>2. Données collectées</h2>
+<p>L'application collecte uniquement les données nécessaires à son fonctionnement. Cela peut inclure :</p>
+<ul>
+    <li>Données d'usage (objectifs créés, étapes planifiées, progression)</li>
+    <li>Notifications locales (aucune transmission à des tiers)</li>
+    <li>Un identifiant unique par appareil (UUID), généré aléatoirement au premier lancement et stocké de manière chiffrée. Cet identifiant est anonyme et ne permet pas d'identifier personnellement l'utilisateur.</li>
+    <li>Le contenu des objectifs saisis par l'utilisateur, transmis temporairement à un service d'intelligence artificielle pour générer un plan de progression. Ce contenu n'est pas conservé après le traitement.</li>
+</ul>
+<p>GoalStep ne collecte volontairement <strong>aucune donnée personnelle sensible</strong> telle que le nom, l'adresse e-mail ou la localisation.</p>
+
+<h2>3. Stockage et sécurité</h2>
+<p>Les données d'usage (objectifs, étapes, progression) sont stockées <strong>localement sur l'appareil</strong> de l'utilisateur, dans un espace de stockage chiffré (EncryptedSharedPreferences et base de données Room).</p>
+<p>Lors de la génération d'un plan par l'IA, les données suivantes sont transmises à des services externes sécurisés :</p>
+<ul>
+    <li>L'UUID de l'appareil est envoyé à un serveur proxy Cloudflare Workers pour vérifier l'authenticité de la requête.</li>
+    <li>Le contenu de l'objectif saisi est transmis à l'API Google Gemini pour générer le plan. Ce contenu est traité en temps réel et n'est pas conservé par GoalStep.</li>
+</ul>
+<p>Toutes les communications avec les serveurs externes sont effectuées via HTTPS.</p>
+
+<h2>4. Tiers et partage</h2>
+<p>GoalStep ne revend ni ne partage aucune donnée personnelle avec des tiers à des fins commerciales. Les services tiers suivants sont utilisés dans le cadre du fonctionnement de l'application :</p>
+<ul>
+    <li><strong>Cloudflare Workers</strong> — utilisé comme proxy d'authentification pour sécuriser les appels à l'API d'IA. Politique de confidentialité : <a href="https://www.cloudflare.com/privacypolicy/" style="color:#00E0FF;">cloudflare.com/privacypolicy</a></li>
+    <li><strong>Google Gemini API</strong> — utilisé pour générer les plans de progression à partir des objectifs saisis. Politique de confidentialité : <a href="https://policies.google.com/privacy" style="color:#00E0FF;">policies.google.com/privacy</a></li>
+    <li><strong>Google Play Integrity API</strong> — utilisé pour vérifier l'authenticité de l'application et de l'appareil, afin de protéger le service contre les usages abusifs. Politique de confidentialité : <a href="https://policies.google.com/privacy" style="color:#00E0FF;">policies.google.com/privacy</a></li>
+</ul>
+
+<h2>5. Droits de l'utilisateur</h2>
+<p>Conformément au RGPD, l'utilisateur bénéficie de droits d'accès, de rectification et de suppression des données le concernant. Dans GoalStep, ces actions sont réalisables directement via les paramètres de l'application. La suppression de l'application entraîne la suppression de toutes les données locales. L'UUID de l'appareil peut être réinitialisé en réinstallant l'application.</p>
+
+<h2>6. Modifications de la politique</h2>
+<p>Cette politique peut être modifiée afin de s'adapter à de futurs changements fonctionnels ou légaux. La date de mise à jour sera ajustée en conséquence.</p>
+
+<h2>7. Contact</h2>
+<p>Pour toute question concernant cette politique, l'utilisateur peut contacter le support via l'adresse suivante : wabenapp@outlook.fr</p>
+
+</body>
+</html>
